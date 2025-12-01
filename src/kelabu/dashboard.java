@@ -221,7 +221,6 @@ public class dashboard extends javax.swing.JFrame {
 
         btn_transksi.setFont(new java.awt.Font("Tahoma", 3, 12)); // NOI18N
         btn_transksi.setText("MENU TRANSAKSI");
-        btn_transksi.setEnabled(false);
         btn_transksi.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btn_transksiActionPerformed(evt);
@@ -318,7 +317,7 @@ public class dashboard extends javax.swing.JFrame {
         try {
             masakan m = new masakan();
             this.stat = k.getCon().prepareStatement("update masakan set nama_masakan=?,"
-                + "harga=?,status=? where id_masakan?");
+                + "harga=?,status=? where id_masakan=?");
             stat.setString(1, m.nama_masakan);
             stat.setInt(2, m.harga);
             stat.setString(3, m.status);
@@ -387,7 +386,11 @@ public class dashboard extends javax.swing.JFrame {
         // TODO add your handling code here:
         masakan tran = new masakan();
         tran.setVisible(true);
-        this.setVisible(false);
+        this.setVisible(true);
+        
+        masakan tran2 = new masakan();
+        tran2.setVisible(true);
+        this.setVisible(true);
     }//GEN-LAST:event_btn_transksiActionPerformed
 
     /**

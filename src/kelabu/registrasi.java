@@ -360,7 +360,7 @@ public class registrasi extends javax.swing.JFrame {
         // TODO add your handling code here:
         try {
             user u = new user();
-            this.stat = k.getCon().prepareStatement("insert into user values(?,?,?,?,?)");
+            this.stat = k.getCon().prepareStatement("insert into user values(?,?,?,?,?)"); //memasukan 1 baris data
             stat.setInt(1, 0);
             stat.setString(2, u.username);
             stat.setString(3, u.password);
